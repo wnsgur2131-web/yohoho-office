@@ -1,0 +1,249 @@
+{
+  "service": {
+    "name": "요호호 비서실",
+    "shortName": "요호호",
+    "assistant": "요호호",
+    "owner": "장준혁",
+    "date": "2026-12-01",
+    "updatedAt": "2026-12-01 20:23"
+  },
+  "bubble": {
+    "template": "오늘 {published}건 발행, 저녁 점검 {check}건 남았어요!",
+    "templateDone": "오늘 {published}건 발행, 저녁 점검은 다 끝났어요!"
+  },
+  "channels": [
+    {
+      "id": "threads",
+      "emoji": "🧵",
+      "name": "스레드",
+      "handle": "dade.1004",
+      "accent": "#D6408A",
+      "tint": "#FDE9F2",
+      "edge": "#F7D5E5",
+      "status": "오전 4건 · 오후 3건 게시 완료",
+      "published": [
+        {
+          "time": "09:26~09:30",
+          "title": "연지메국밥, 12월부터 09:00~15:00 단축 운영",
+          "note": "미원 무첨가 · 11가지 야채 · 멸치육수 · 뒤편 주차장",
+          "url": "https://www.threads.com/@dade.1004/post/DgYsFXsk9hH"
+        },
+        {
+          "time": "09:26~09:30",
+          "title": "12월 첫날 일교차, 옷 고르기 어려운 날",
+          "note": "칼국수 · 수제비 · 굴국밥 · 붕어빵 일상 썰",
+          "url": "https://www.threads.com/@dade.1004/post/DgYsLtCk6lN"
+        },
+        {
+          "time": "09:26~09:30",
+          "title": "겨울 난방비 절약, 침구 온기 지키기",
+          "note": "탄소피복열선 · 15시간 자동 차단 · naver.me 링크 1개",
+          "url": "https://www.threads.com/@dade.1004/post/DgYsQXeE7aE"
+        },
+        {
+          "time": "09:26~09:30",
+          "title": "스하리 — 맞팔 · 반하리 환영",
+          "note": "12월 첫날 인사 글",
+          "url": "https://www.threads.com/@dade.1004/post/DgYsS6FE38E"
+        },
+        {
+          "time": "18:02",
+          "title": "낮 18도 → 밤 6도, 퇴근길 붕어빵 · 호떡",
+          "note": "광주 하남은 줄이 짧다는 일상 썰",
+          "url": "https://www.threads.com/@dade.1004/post/DgZnN5JE29Y"
+        },
+        {
+          "time": "18:03",
+          "title": "겨울밤 난방, 보일러파야 전기파야?",
+          "note": "관리비 예고 → 잘 때만 보일러 끄고 침구 온기 지키기",
+          "url": "https://www.threads.com/@dade.1004/post/DgZnTEsE_J9"
+        },
+        {
+          "time": "18:04",
+          "title": "히트소울 전기매트 실사용 포인트",
+          "note": "논슬립 · 15시간 차단 · EMF 환경인증 · 9단 조절 / 싱글 69,900원 · 더블 79,900원",
+          "url": "https://www.threads.com/@dade.1004/post/DgZnYYaE1vI"
+        }
+      ],
+      "extras": [
+        {
+          "time": "18:10",
+          "title": "소통 작업",
+          "note": "오전 맞팔 5명 · 광주 지역 3명 팔로우, 저녁 새 댓글 답글 2건 · 팔로워 댓글 3건"
+        }
+      ],
+      "pending": [],
+      "held": []
+    },
+    {
+      "id": "instagram",
+      "emoji": "📸",
+      "name": "인스타그램",
+      "handle": "heattssoul",
+      "accent": "#DF6A3C",
+      "tint": "#FDEEE4",
+      "edge": "#F8DACB",
+      "status": "피드 2건 게시 완료 · 스토리 2건 대기",
+      "published": [
+        {
+          "time": "16:07",
+          "title": "16시 피드 — 싱글 · 더블 분리 반영 카드뉴스",
+          "note": "피드 1건 게시 · 광주 인테리어 · 가구 계정 3곳 팔로우",
+          "url": "https://www.instagram.com/p/DgZZoWnHd4U/"
+        },
+        {
+          "time": "20:05",
+          "title": "20시 피드 — 아이들과 매트 실물 사진 캐러셀",
+          "note": "실물 사진 3장 · 4:5 크롭 · 글자 · 로고 없음",
+          "url": "https://www.instagram.com/p/DgZ1J5KHZIH/"
+        }
+      ],
+      "extras": [],
+      "pending": [
+        {
+          "time": "16:00",
+          "kind": "user",
+          "title": "16시 스토리 9:16 이미지",
+          "note": "이미지 준비 완료 — 앱에서 업로드하면 끝나요"
+        },
+        {
+          "time": "20:00",
+          "kind": "user",
+          "title": "20시 스토리 9:16 이미지",
+          "note": "실물 사진으로 준비 완료 — 앱에서 업로드하면 끝나요"
+        }
+      ],
+      "held": []
+    },
+    {
+      "id": "blog-gwangju",
+      "emoji": "🍲",
+      "name": "광주한끼",
+      "handle": "dkrxkdldhs3",
+      "accent": "#2F9E63",
+      "tint": "#E8F7ED",
+      "edge": "#CDEBD8",
+      "status": "3건 발행 완료",
+      "published": [
+        {
+          "time": "09:15",
+          "title": "12월 첫날 일교차 큰 광주 날씨, 점심으로 속 풀리는 칼국수 · 수제비 고르는 팁",
+          "note": "계절 음식 · 태그 5개 · 서로이웃 3명 신청",
+          "url": "https://blog.naver.com/dkrxkdldhs3/224499308922"
+        },
+        {
+          "time": "12:26",
+          "title": "12월 찬 바람 불 때 생각나는 광주 오리탕, 들깨 · 미나리 제대로 즐기는 법",
+          "note": "영미오리탕 · 영업시간 문장 수정 발행까지 완료",
+          "url": "https://blog.naver.com/dkrxkdldhs3/224499562784"
+        },
+        {
+          "time": "15:05",
+          "title": "미원 없이 11가지 야채와 멸치육수로 끓여 낸 '연지메국밥 하남점'",
+          "note": "실제 사진 3장 · 하남 맛집 서로이웃 3명 신청",
+          "url": "https://blog.naver.com/dkrxkdldhs3/224499788295"
+        }
+      ],
+      "extras": [],
+      "pending": [],
+      "held": []
+    },
+    {
+      "id": "blog-winter",
+      "emoji": "🔥",
+      "name": "따뜻한 겨울연구소",
+      "handle": "trustmall24",
+      "accent": "#2F6FD0",
+      "tint": "#E7F0FD",
+      "edge": "#CFE0F7",
+      "status": "2건 발행 완료",
+      "published": [
+        {
+          "time": "10:12",
+          "title": "접었다 폈다 해도 괜찮을까? 오래 안전하게 쓰는 전기매트 고르는 4가지 기준",
+          "note": "히트소울 전기매트 카테고리 · 태그 5개",
+          "url": "https://blog.naver.com/trustmall24/224499376814"
+        },
+        {
+          "time": "16:17",
+          "title": "추운 겨울밤, 집에서 즐기는 따뜻한 홈카페 음료 3가지와 포근한 휴식 루틴",
+          "note": "겨울 간식 · 집콕 · 홈카페 블로거 5명 서로이웃 신청",
+          "url": "https://blog.naver.com/trustmall24/224499892073"
+        }
+      ],
+      "extras": [
+        {
+          "time": "16:45",
+          "title": "기존 전기매트 글 2편 실물 사진 교체",
+          "note": "11/30 · 12/1 글의 AI 이미지를 실물 사진으로 바꿔 수정 발행 · 대표이미지까지 반영"
+        }
+      ],
+      "pending": [],
+      "held": []
+    },
+    {
+      "id": "smartstore",
+      "emoji": "🛒",
+      "name": "스마트스토어",
+      "handle": "trustmall24",
+      "accent": "#7A5AD6",
+      "tint": "#F0EBFD",
+      "edge": "#E0D6F8",
+      "status": "그룹상품 분리 완료 · 리뷰 · Q&A 미답변 0건",
+      "published": [],
+      "extras": [
+        {
+          "title": "싱글 · 더블 그룹상품 분리 완료",
+          "note": "싱글 69,900원(재고 847) · 더블 79,900원 · 리뷰 107건(4.76점) 그대로 유지 · A/S 062-531-6555"
+        },
+        {
+          "title": "20시 리뷰 · Q&A 확인",
+          "note": "미답변 0건 — 답글 달 대기 건 없음"
+        }
+      ],
+      "pending": [],
+      "held": []
+    },
+    {
+      "id": "place-ads",
+      "emoji": "📍",
+      "name": "플레이스 & 광고",
+      "handle": "네이버 · 연지메국밥",
+      "accent": "#C98A1B",
+      "tint": "#FCF3DC",
+      "edge": "#F3E4BB",
+      "status": "영업시간 수정 요청 · 직접광고 가동",
+      "published": [],
+      "extras": [
+        {
+          "title": "연지메국밥 영업시간 09:00~15:00 수정 요청",
+          "note": "플레이스 반영 확인 대기"
+        },
+        {
+          "title": "네이버 직접광고 세팅 완료",
+          "note": "일 20만 원 (쇼핑검색 12만 + 파워링크 8만) · 기본입찰 1,800원 · 제외 검색어 7개"
+        },
+        {
+          "time": "14:00",
+          "title": "첫 구매 1건 발생",
+          "note": "79,900원 · 구매 ROAS 약 228% · 비즈머니 약 99.7만 원 남음"
+        }
+      ],
+      "pending": [
+        {
+          "time": "20:20",
+          "kind": "check",
+          "title": "플레이스 리뷰 · 영업시간 반영 점검",
+          "note": "어젯밤 못 본 리뷰와 09~15시 반영 여부 확인"
+        },
+        {
+          "time": "20:40",
+          "kind": "check",
+          "title": "광고 효율 점검",
+          "note": "파워링크 비즈채널 검토 결과 · 키워드별 ROAS 확인"
+        }
+      ],
+      "held": []
+    }
+  ]
+}
