@@ -673,6 +673,7 @@ function badgeFor(channel) {
     return (allCheck ? '점검 ' : '대기 ') + channel.pending.length;
   }
   if (channel.published.length) return '발행 ' + channel.published.length;
+  if (channel.extras.length) return '진행 ' + channel.extras.length;
   return '정상';
 }
 
