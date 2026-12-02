@@ -280,7 +280,7 @@
     <img src="yohoho-desk.png" alt="따뜻한 서재 책상 앞에서 모니터를 보며 일하는 분홍색 ㅇ 캐릭터 요호호" width="1506" height="941">
     <div class="bubble">
       <div class="bubble-name"><i aria-hidden="true">ㅇ</i>요호호</div>
-      <p class="bubble-text" id="bubbleText">오늘 6건 발행, 남은 점검 9건 있어요!</p>
+      <p class="bubble-text" id="bubbleText">오늘 6건 발행, 남은 점검 7건 있어요!</p>
     </div>
   </section>
 
@@ -289,7 +289,7 @@
   <section class="grid" id="grid" aria-label="채널별 현황"></section>
 
   <footer class="foot">
-    <span id="updated">마지막 갱신 · 12.02 10:35</span>
+    <span id="updated">마지막 갱신 · 12.02 15:25</span>
     <button class="refresh" id="refreshBtn" type="button">새로고침</button>
   </footer>
 </main>
@@ -313,7 +313,7 @@ const FALLBACK_DATA =
     "assistant": "요호호",
     "owner": "대표님",
     "date": "2026-12-02",
-    "updatedAt": "2026-12-02 10:35"
+    "updatedAt": "2026-12-02 15:25"
   },
   "bubble": {
     "template": "오늘 {published}건 발행, 남은 점검 {check}건 있어요!",
@@ -404,7 +404,7 @@ const FALLBACK_DATA =
       "accent": "#2F9E63",
       "tint": "#E8F7ED",
       "edge": "#CDEBD8",
-      "status": "1건 발행 완료 · 15시 1건 대기",
+      "status": "1건 발행 완료 · 15시 1건 발행 중",
       "published": [
         {
           "time": "09:30",
@@ -423,7 +423,7 @@ const FALLBACK_DATA =
         {
           "time": "15:00",
           "title": "연지메국밥 하남점 1편 발행",
-          "note": "14:40 초안 보고 → 승인 후 15:00 발행"
+          "note": "14:58 초안 승인 → 로그인 마치고 실제 사진 3장으로 작성 중 · 완료되면 다음 갱신에 반영"
         }
       ],
       "held": []
@@ -436,7 +436,7 @@ const FALLBACK_DATA =
       "accent": "#2F6FD0",
       "tint": "#E7F0FD",
       "edge": "#CFE0F7",
-      "status": "1편 발행 완료 (하루 1편 체제)",
+      "status": "1편 발행 완료 (하루 1편 체제 마무리)",
       "published": [
         {
           "time": "10:22",
@@ -492,12 +492,12 @@ const FALLBACK_DATA =
       "accent": "#C98A1B",
       "tint": "#FCF3DC",
       "edge": "#F3E4BB",
-      "status": "매장 정보 반영 유지 · 20:20 리뷰 점검 대기",
+      "status": "대표사진 직접 변경 완료 · 20:20 리뷰 점검 대기",
       "published": [],
       "extras": [
         {
           "title": "매장 정보 상태",
-          "note": "주차장 사진 · 영업시간 09:00~15:00 공개 화면 반영 유지"
+          "note": "주차장 사진 · 영업시간 09:00~15:00 공개 반영 유지 · 대표사진은 대표님이 직접 교체 · 라스트오더 미표기 유지"
         }
       ],
       "pending": [
@@ -507,12 +507,7 @@ const FALLBACK_DATA =
           "note": "긍정 리뷰 바로 답글 · 낮은 평점은 건수만 보고"
         }
       ],
-      "held": [
-        {
-          "title": "대표사진 교체 · 라스트오더 14:30 표기",
-          "note": "대표님 확인 대기"
-        }
-      ]
+      "held": []
     },
     {
       "id": "naver-ads",
@@ -522,29 +517,29 @@ const FALLBACK_DATA =
       "accent": "#0F8B8D",
       "tint": "#E6F6F6",
       "edge": "#C9EAEA",
-      "status": "쇼핑검색 · 파워링크 직접 운영 중 · 효율 점검 중",
+      "status": "쇼핑검색 · 파워링크 직접 운영 중 · 오후 점검 효율 양호",
       "published": [],
       "extras": [
         {
           "title": "광고 운영 상태",
-          "note": "쇼핑검색 · 파워링크 직접 운영 · 입찰 · 예산 · 제외 검색어 조정 유지 · 점검 3회/일"
+          "note": "쇼핑검색 · 파워링크 직접 운영 · 입찰 · 예산 · 제외 검색어 조정 반영 유지 · 점검 3회/일"
+        },
+        {
+          "time": "11:09",
+          "title": "오전 조정 적용",
+          "note": "더블 소재 입찰 하향 · 경쟁 브랜드 제외어 추가 완료 · CPC 내려옴 확인"
+        },
+        {
+          "time": "14:03",
+          "title": "오후 점검",
+          "note": "구매 2건 발생 · 구매 ROAS 200% 이상으로 양호 · 설정 변경 없음"
         }
       ],
       "pending": [
         {
-          "time": "10:30",
-          "title": "효율 점검 진행 중",
-          "note": "검색어 보고서로 비효율 키워드 · 유망 검색어 확인 중"
-        },
-        {
-          "time": "14:00",
-          "title": "효율 점검",
-          "note": "오전 소진 · 구매 ROAS 확인"
-        },
-        {
           "time": "20:40",
-          "title": "효율 점검",
-          "note": "하루 마감 점검 — 내일 입찰 · 예산 판단"
+          "title": "저녁 마감 점검",
+          "note": "더블 소재 0전환 · 파워링크 저조 키워드 재확인 → 입찰·소재 판단"
         }
       ],
       "held": []
