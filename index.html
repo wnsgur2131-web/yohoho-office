@@ -280,7 +280,7 @@
     <img src="yohoho-desk.png" alt="따뜻한 서재 책상 앞에서 모니터를 보며 일하는 분홍색 ㅇ 캐릭터 요호호" width="1506" height="941">
     <div class="bubble">
       <div class="bubble-name"><i aria-hidden="true">ㅇ</i>요호호</div>
-      <p class="bubble-text" id="bubbleText">오늘 3건 발행 · 검토·계정 보호로 채널은 잠시 쉼 · 이모티콘 26장 내일 등록, 도안 10종 로그인 대기, 단체톡 수칙 공지 완료!</p>
+      <p class="bubble-text" id="bubbleText">오늘 3건 발행 · 검토·계정 보호로 채널은 잠시 쉼 · 디자인허브 도안 3종 심사 대기, OGQ 26장 내일 등록, 라인 세트 준비 중!</p>
     </div>
   </section>
 
@@ -289,7 +289,7 @@
   <section class="grid" id="grid" aria-label="채널별 현황"></section>
 
   <footer class="foot">
-    <span id="updated">마지막 갱신 · 12.03 18:25</span>
+    <span id="updated">마지막 갱신 · 12.03 21:10</span>
     <button class="refresh" id="refreshBtn" type="button">새로고침</button>
   </footer>
 </main>
@@ -314,11 +314,11 @@ const FALLBACK_DATA =
     "owner": "대표님",
     "date": "2026-12-03",
     "dateLabel": "2026년 12월 3일 (목)",
-    "updatedAt": "2026-12-03 18:25"
+    "updatedAt": "2026-12-03 21:10"
   },
   "bubble": {
-    "template": "오늘 {published}건 발행 · 검토·계정 보호로 채널은 잠시 쉼 · 이모티콘 26장 내일 등록, 도안 10종 로그인 대기, 단체톡 수칙 공지 완료!",
-    "templateDone": "오늘 {published}건 발행 · 검토·계정 보호로 채널은 잠시 쉼 · 이모티콘 26장 내일 등록, 도안 10종 로그인 대기, 단체톡 수칙 공지 완료!"
+    "template": "오늘 {published}건 발행 · 검토·계정 보호로 채널은 잠시 쉼 · 디자인허브 도안 3종 심사 대기, OGQ 26장 내일 등록, 라인 세트 준비 중!",
+    "templateDone": "오늘 {published}건 발행 · 검토·계정 보호로 채널은 잠시 쉼 · 디자인허브 도안 3종 심사 대기, OGQ 26장 내일 등록, 라인 세트 준비 중!"
   },
   "channels": [
     {
@@ -374,6 +374,11 @@ const FALLBACK_DATA =
           "time": "18:25",
           "title": "저녁 상태",
           "note": "검토 결과 아직 없음 · 17:30 회차도 미발행 · 계정은 건드리지 않고 대기"
+        },
+        {
+          "time": "21:10",
+          "title": "밤 상태",
+          "note": "20:30 회차도 미발행 · 검토 결과 아직 없음 · 계정은 건드리지 않고 대기"
         }
       ],
       "pending": [],
@@ -408,6 +413,11 @@ const FALLBACK_DATA =
           "time": "18:25",
           "title": "저녁 상태",
           "note": "검토 결과 없음 · 20:00 회차는 보류 유지 · 풀리면 하루 1건 가볍게"
+        },
+        {
+          "time": "21:10",
+          "title": "밤 상태",
+          "note": "20:00 회차 미발행 · 검토 결과 없음 · 재개는 내일 지시 확인 뒤"
         }
       ],
       "pending": [
@@ -511,6 +521,11 @@ const FALLBACK_DATA =
           "time": "18:25",
           "title": "저녁 상태",
           "note": "재개 전까지 로그인 시도 없음 · 20:00 점검도 쉼 · 12/4 오전에 풀고 10:30부터 확인"
+        },
+        {
+          "time": "21:10",
+          "title": "밤 상태",
+          "note": "20:00 점검도 쉼 · 재개 전까지 로그인 시도 없음 · 12/4 오전에 풀고 10:30부터 확인"
         }
       ],
       "pending": [
@@ -591,6 +606,11 @@ const FALLBACK_DATA =
           "time": "18:25",
           "title": "저녁 상태",
           "note": "재개 전까지 로그인 시도 없음 · 20:40 점검도 쉼 · 12/4 09:30 재개 뒤 10:30 점검"
+        },
+        {
+          "time": "21:10",
+          "title": "밤 상태",
+          "note": "20:40 점검도 쉼 · 12/4 09:30 재개 뒤 10:30 점검"
         }
       ],
       "pending": [
@@ -602,9 +622,59 @@ const FALLBACK_DATA =
         }
       ],
       "held": []
+    },
+    {
+      "id": "revenue",
+      "emoji": "🎨",
+      "name": "수익화 준비",
+      "handle": "미리캔버스 · OGQ · 라인",
+      "accent": "#9A5BB5",
+      "tint": "#F5EBFA",
+      "edge": "#E6D5F0",
+      "status": "진행 중 — 디자인허브 도안 3종 심사 대기 · OGQ·라인은 내일 등록 준비",
+      "published": [],
+      "extras": [
+        {
+          "time": "20:54",
+          "title": "미리캔버스 3종 심사 제출",
+          "note": "손그림 도안 3종(뚝배기 국밥·붕어빵·리본 배너) PNG 요소로 제출 · 생성형 AI 표기·프리미엄 라이선스 · 심사 대기 3"
+        },
+        {
+          "title": "네이버 OGQ",
+          "note": "야근 고양이 26장 규격 맞춰 준비 완료 · 내일 오전 등록 대기"
+        },
+        {
+          "time": "21:10",
+          "title": "라인 스티커",
+          "note": "32종 세트 규격·AI 표기·정산 조건 확인 중 · 업로드용 파일 만드는 중"
+        },
+        {
+          "title": "남은 도안",
+          "note": "나머지 7종은 3종 승인 반응 본 뒤 업로드 · 하루 20개 한도 중 3개 사용"
+        }
+      ],
+      "pending": [
+        {
+          "time": "12/4 오전",
+          "title": "OGQ 26장 등록",
+          "note": "네이버 재개되면 26장 등록·심사 제출",
+          "kind": "user"
+        },
+        {
+          "time": "심사 뒤",
+          "title": "디자인허브 남은 7종",
+          "note": "3종 승인 결과 보고 이어서 업로드",
+          "kind": "user"
+        }
+      ],
+      "held": [
+        {
+          "title": "카카오 이모티콘 제출",
+          "note": "보류 — 생성형 AI 제작 제한 규정 · 32종 파일은 보관"
+        }
+      ]
     }
   ]
-}
 };
 
 const $ = (id) => document.getElementById(id);
