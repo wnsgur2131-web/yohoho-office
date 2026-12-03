@@ -1,6 +1,6 @@
 /* 요호호 비서실 — 홈 화면 앱(PWA)용 서비스 워커
    화면(index.html)과 아이콘은 캐시에서 바로, data.json은 최신 우선으로 가져옵니다. */
-const CACHE = 'yohoho-office-v7';
+const CACHE = 'yohoho-office-v8';
 const SHELL = [
   './',
   './index.html',
