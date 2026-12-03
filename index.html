@@ -273,14 +273,14 @@
   <header class="app-head">
     <div class="app-badge" aria-hidden="true">ㅇ</div>
     <div class="app-title">요호호 비서실</div>
-    <div class="live"><span class="dot" aria-hidden="true"></span>LIVE · <span id="liveDate">12.02</span></div>
+    <div class="live"><span class="dot" aria-hidden="true"></span>LIVE · <span id="liveDate">12.03</span></div>
   </header>
 
   <section class="hero">
     <img src="yohoho-desk.png" alt="따뜻한 서재 책상 앞에서 모니터를 보며 일하는 분홍색 ㅇ 캐릭터 요호호" width="1506" height="941">
     <div class="bubble">
       <div class="bubble-name"><i aria-hidden="true">ㅇ</i>요호호</div>
-      <p class="bubble-text" id="bubbleText">오늘 10건 발행, 남은 점검 4건 있어요!</p>
+      <p class="bubble-text" id="bubbleText">오늘 3건 발행, 남은 점검 3건 · 지원금·환급금 조회 마쳤고 피클 사무실 짓는 중이에요!</p>
     </div>
   </section>
 
@@ -289,7 +289,7 @@
   <section class="grid" id="grid" aria-label="채널별 현황"></section>
 
   <footer class="foot">
-    <span id="updated">마지막 갱신 · 12.02 18:25</span>
+    <span id="updated">마지막 갱신 · 12.03 10:35</span>
     <button class="refresh" id="refreshBtn" type="button">새로고침</button>
   </footer>
 </main>
@@ -312,12 +312,12 @@ const FALLBACK_DATA =
     "shortName": "요호호",
     "assistant": "요호호",
     "owner": "대표님",
-    "date": "2026-12-02",
-    "updatedAt": "2026-12-02 18:25"
+    "date": "2026-12-03",
+    "updatedAt": "2026-12-03 10:35"
   },
   "bubble": {
-    "template": "오늘 {published}건 발행, 남은 점검 {check}건 있어요!",
-    "templateDone": "오늘 {published}건 발행, 점검은 다 끝났어요!"
+    "template": "오늘 {published}건 발행, 남은 점검 {check}건 · 지원금·환급금 조회 마쳤고 피클 사무실 짓는 중이에요!",
+    "templateDone": "오늘 {published}건 발행, 점검은 다 끝났어요 · 지원금·환급금 조회 완료!"
   },
   "channels": [
     {
@@ -328,68 +328,48 @@ const FALLBACK_DATA =
       "accent": "#D6408A",
       "tint": "#FDE9F2",
       "edge": "#F7D5E5",
-      "status": "오늘 7건 게시 완료 · 저녁 소통은 사람 확인 뒤 재개",
+      "status": "오전 3건 게시 완료 · Meta 계정 검토 중이라 자동 작업 정지",
       "published": [
         {
-          "time": "09:02",
-          "title": "연지메국밥, 12월부터 9시~3시만 여는 단축영업",
-          "note": "미원 무첨가 · 11가지 야채 · 멸치육수 · 뒤편 무료 주차장",
-          "url": "https://www.threads.com/@dade.1004/post/DgbOJdXE7x5"
+          "time": "09:00",
+          "title": "이슬비 그친 아침 해장 한 그릇 — 연지메국밥 09~15시 단축영업",
+          "note": "미원 무첨가 11가지 야채 · 멸치육수 · 뒤편 무료 주차장 · 텍스트 전용",
+          "url": "https://www.threads.com/@dade.1004/post/Dgdy9zPE5CO"
         },
         {
-          "time": "09:02",
-          "title": "광주 아침 6도 → 낮 19도, 일교차 13도인 날",
-          "note": "내일 새벽 비 소식 · 국물 · 붕어빵 · 팥죽 일상 썰",
-          "url": "https://www.threads.com/@dade.1004/post/DgbOMAAE8Dh"
+          "time": "09:00",
+          "title": "국밥집 사장의 12월 굴국밥 썰",
+          "note": "음식·일상 글 · 김이·쪽파 고르기 · 국물 뽀얀 집 · 가게 홍보 없음",
+          "url": "https://www.threads.com/@dade.1004/post/DgdzIj5E_oe"
         },
         {
-          "time": "09:02",
-          "title": "일교차 큰 밤, 보일러 대신 침구 온기 지키기",
-          "note": "탄소피복열선 · 15시간 자동 차단 · EMF 인증 · 링크 1개",
-          "url": "https://www.threads.com/@dade.1004/post/DgbOQkYEzL4"
-        },
-        {
-          "time": "09:02",
-          "title": "수요일 아침 스하리 — 먼저 오면 바로 반하리",
-          "note": "짧은 소통 글 · 좋아요 3 · 답글 2",
-          "url": "https://www.threads.com/@dade.1004/post/DgbOSpFE07Y"
-        },
-        {
-          "time": "18:00",
-          "title": "내일 새벽 비 오기 전날 밤, 퇴근길 어묵 국물 · 슈크림 붕어빵 썰",
-          "note": "생활 톤 음식·일상 글 · 연지메 홍보 없음 · 텍스트 전용",
-          "url": "https://www.threads.com/@dade.1004/post/DgcL6erEz1c"
-        },
-        {
-          "time": "18:00",
-          "title": "난방비 고지서 · 모레 아침 0도, 이불 속만 데우는 겨울밤",
-          "note": "전기매트 · 겨울 생활 일상 썰 · 텍스트 전용",
-          "url": "https://www.threads.com/@dade.1004/post/DgcMBdsk_HT"
-        },
-        {
-          "time": "18:00",
-          "title": "아이 있는 집이 전기매트 고를 때 본 4가지",
-          "note": "15시간 자동 차단 · 논슬립 · 탄소피복열선 · EMF 전자기장 환경인증 · 스토어 링크 카드 표시",
-          "url": "https://www.threads.com/@dade.1004/post/DgcMKbGE_0b"
+          "time": "09:00",
+          "title": "내일 새벽 0도, 난방비 대신 침구 온기 지키는 겨울밤",
+          "note": "탄소피복열선 · 15시간 자동 차단 · EMF 인증 · 논슬립 · 싱글 69,900원 · 링크 1개",
+          "url": "https://www.threads.com/@dade.1004/post/DgdzSC_k9xg"
         }
       ],
       "extras": [
         {
-          "time": "09:16",
-          "title": "오전 소통",
-          "note": "답글 2건 · 다른 계정 댓글 3건 · 좋아요 7건 · 광주 지역 5명 팔로우 · 팔로워 79명"
+          "time": "09:05",
+          "title": "가벼운 소통",
+          "note": "좋아요 4건 · 리포스트 1건 · 광주 계정 팔로우 누른 순간 계정 확인 페이지로 넘어가 재시도 없이 중단"
         },
         {
-          "time": "18:05",
-          "title": "저녁 소통",
-          "note": "답글 2건 (광주 오면 점심 때 오라는 안내 · 카스테라 답) · 스팸 초대 링크 2건 건너뜀"
+          "time": "10:14",
+          "title": "계정 상태",
+          "note": "대표님이 앱에서 사람 확인(재고 요청) 마침 → 검토 중 · 결과 나올 때까지 발행·소통 없음"
+        },
+        {
+          "title": "발행 방식 변경",
+          "note": "몰아 올리지 않고 1건씩(09:00 · 13:00 · 17:30 · 20:30) · 팔로우·좋아요·리포스트는 제외"
         }
       ],
       "pending": [],
       "held": [
         {
-          "title": "저녁 소통 나머지",
-          "note": "보류 — Meta '사람 확인' 화면으로 중단 · 남은 맞팔·하트·댓글 3~5·광주 지역 2~3 팔로우 · 휴대폰 앱 인증 뒤 재개"
+          "title": "13:00 이후 발행 회차",
+          "note": "보류 — Meta 검토 해제 전까지 발행·소통 정지 · 풀리면 1건씩 조심해서 재개"
         }
       ]
     },
@@ -401,20 +381,30 @@ const FALLBACK_DATA =
       "accent": "#DF6A3C",
       "tint": "#FDEEE4",
       "edge": "#F8DACB",
-      "status": "16시 회차 미발행 (사람 확인 대기) · 20시 회차 대기",
+      "status": "Meta 계정 검토 중 · 발행 일시정지 (16시·20시 회차 없음)",
       "published": [],
-      "extras": [],
+      "extras": [
+        {
+          "time": "10:14",
+          "title": "계정 상태",
+          "note": "스레드와 같은 Meta 계정 · 검토 중이라 로그인·업로드 모두 멈춰 둠"
+        },
+        {
+          "title": "마지막 발행",
+          "note": "12/2 20:00 피드 1건(실물 사진 3장) · 오늘은 발행 없음"
+        }
+      ],
       "pending": [
         {
-          "time": "20:00",
-          "title": "피드 1 + 스토리 1 (전기매트)",
-          "note": "사람 확인이 풀린 뒤 게시 · 실물 사진 섞은 실사용 후기 톤 · 광주 지역 계정 3명 내외"
+          "title": "재개 대기",
+          "note": "Meta 검토 결과와 대표님 지시 뒤 재개 · 재개하면 하루 1건 가볍게",
+          "kind": "user"
         }
       ],
       "held": [
         {
-          "title": "16:00 피드·스토리 회차",
-          "note": "보류 — 같은 Meta 계정 사람 확인 화면으로 16시 회차 미발행 · 인증 뒤 재개"
+          "title": "16:00 · 20:00 피드·스토리",
+          "note": "보류 — 검토 해제 전까지 미발행"
         }
       ]
     },
@@ -426,32 +416,26 @@ const FALLBACK_DATA =
       "accent": "#2F9E63",
       "tint": "#E8F7ED",
       "edge": "#CDEBD8",
-      "status": "2건 발행 완료 (오전 계절 음식 · 오후 연지메국밥)",
-      "published": [
-        {
-          "time": "09:30",
-          "title": "12월 큰 일교차에 생각나는 광주 겨울 음식, 제철 굴국밥 · 매생이국 · 팥죽 고르는 팁",
-          "note": "계절 음식 · 태그 5개 · 신규 이미지 2장 · 서로이웃 4명 신청",
-          "url": "https://blog.naver.com/dkrxkdldhs3/224500812209"
-        },
-        {
-          "time": "15:32",
-          "title": "내일 비 소식 앞두고 생각나는 한 그릇, 하남동 가정식 국밥 (09시 오픈 · 뒤편 주차)",
-          "note": "실제 사진 4장(뚝배기 · 육수 · 슬로건 안내판 · 주차장, AI 생성 없음) · 로그인 보안확인으로 32분 늦게 발행",
-          "url": "https://blog.naver.com/dkrxkdldhs3/224501329875"
-        }
-      ],
+      "status": "일시정지 — 12/3~12/5 휴지, 12/6 재개 확인",
+      "published": [],
       "extras": [
         {
-          "title": "주간 맛집 코너 (화·목·토)",
-          "note": "수요일이라 오늘은 해당 없음 · 다음은 12/3(목) 12:00"
+          "title": "휴지 기간",
+          "note": "3일간 블로그·주간 맛집 코너 모두 쉼 · 발행·서로이웃·댓글 작업 없음"
         },
         {
-          "title": "댓글 · 서로이웃",
-          "note": "댓글 0건 · 서로이웃 신청 오늘 7명 (오전 4 · 오후 3)"
+          "title": "마지막 발행",
+          "note": "12/2 오전 계절 음식 1편 · 오후 연지메국밥 1편(실제 사진 4장, AI 이미지 없음)"
         }
       ],
-      "pending": [],
+      "pending": [
+        {
+          "time": "12/6 09:00",
+          "title": "재개 여부 확인",
+          "note": "대표님 지시로 3일 쉬는 중 · 재개 여부 확인 뒤 재시작",
+          "kind": "user"
+        }
+      ],
       "held": []
     },
     {
@@ -462,22 +446,25 @@ const FALLBACK_DATA =
       "accent": "#2F6FD0",
       "tint": "#E7F0FD",
       "edge": "#CFE0F7",
-      "status": "1편 발행 완료 (하루 1편 체제)",
-      "published": [
-        {
-          "time": "10:22",
-          "title": "아이 있는 집에서 전기매트 실사용해 보니 달랐던 점 3가지",
-          "note": "싱글·더블 비교 · 논슬립 · 15시간 자동 차단 · 실물 사진 2장",
-          "url": "https://blog.naver.com/trustmall24/224500888368"
-        }
-      ],
+      "status": "일시정지 — 대표님 지시로 중단",
+      "published": [],
       "extras": [
         {
-          "title": "이웃 · 댓글 관리",
-          "note": "서로이웃 5명 신청 · 새 댓글 0건"
+          "title": "마지막 발행",
+          "note": "12/2 10:22 실사용 후기 1편(실물 사진 2장) · 오늘은 발행 없음"
+        },
+        {
+          "title": "재개 조건",
+          "note": "대표님 지시가 있을 때만 재개 · 그전까지 로그인·발행 없음"
         }
       ],
-      "pending": [],
+      "pending": [
+        {
+          "title": "재개 지시 대기",
+          "note": "새 지시 전까지 발행 없음",
+          "kind": "user"
+        }
+      ],
       "held": []
     },
     {
@@ -488,19 +475,28 @@ const FALLBACK_DATA =
       "accent": "#7A5AD6",
       "tint": "#F0EBFD",
       "edge": "#E0D6F8",
-      "status": "미답변 리뷰 · Q&A 0건 유지 · 20시 점검 대기",
+      "status": "미답변 리뷰·Q&A 확인 대기 · 20:00 정기 점검",
       "published": [],
       "extras": [
         {
           "title": "상품 운영 상태",
-          "note": "싱글 · 더블 분리 운영 · 알림받기 쿠폰 · 상품명 · 태그 반영 유지"
+          "note": "싱글·더블 분리 운영 · 알림받기 쿠폰·상품명·태그 반영 유지"
+        },
+        {
+          "title": "최근 확인",
+          "note": "미답변 리뷰 0건 · Q&A 답변완료 유지(12/1 확인) · 12/2 저녁은 로그인 차단으로 미확인"
         }
       ],
       "pending": [
         {
-          "time": "20:00",
+          "time": "오전",
           "title": "리뷰 · Q&A 확인",
-          "note": "긍정 리뷰는 바로 답글 · 낮은 평점은 초안 보고"
+          "note": "광고 점검에 이어 확인 예정 — 긍정 리뷰는 바로 답글, 낮은 평점은 초안 보고"
+        },
+        {
+          "time": "20:00",
+          "title": "정기 점검",
+          "note": "리뷰·Q&A 미답변 확인"
         }
       ],
       "held": [
@@ -518,19 +514,24 @@ const FALLBACK_DATA =
       "accent": "#C98A1B",
       "tint": "#FCF3DC",
       "edge": "#F3E4BB",
-      "status": "대표사진 직접 변경 완료 · 20:20 리뷰 점검 대기",
+      "status": "일시정지 — 리뷰 관리 12/3~12/5 휴지",
       "published": [],
       "extras": [
         {
           "title": "매장 정보 상태",
-          "note": "주차장 사진 · 영업시간 09:00~15:00 공개 반영 유지 · 대표사진은 대표님이 직접 교체 · 라스트오더 미표기 유지"
+          "note": "영업시간 09:00~15:00 · 주차장 사진 공개 유지 · 대표사진은 대표님이 직접 교체"
+        },
+        {
+          "title": "휴지 기간",
+          "note": "플레이스 리뷰 답글 3일간 쉼 · 12/6 재개 확인"
         }
       ],
       "pending": [
         {
-          "time": "20:20",
-          "title": "플레이스 리뷰 확인",
-          "note": "긍정 리뷰 바로 답글 · 낮은 평점은 건수만 보고"
+          "time": "12/6 09:00",
+          "title": "재개 여부 확인",
+          "note": "리뷰 답글 재개 확인 뒤 재시작",
+          "kind": "user"
         }
       ],
       "held": []
@@ -543,34 +544,34 @@ const FALLBACK_DATA =
       "accent": "#0F8B8D",
       "tint": "#E6F6F6",
       "edge": "#C9EAEA",
-      "status": "쇼핑검색 · 파워링크 직접 운영 중 · 오후 점검 구매 ROAS 200% 이상",
+      "status": "쇼핑검색·파워링크 운영 중 · 오전 점검 밀려 14:00 회차에서 확인",
       "published": [],
       "extras": [
         {
+          "time": "10:03",
+          "title": "쇼핑 키워드 첫 순위 점검",
+          "note": "브랜드 키워드 일반 1·2위 유지 · '전기매트'·'2인용 전기매트' 파워링크 2번째 노출 · '전기장판'은 쇼핑 광고로 노출"
+        },
+        {
           "title": "광고 운영 상태",
-          "note": "쇼핑검색 · 파워링크 직접 운영 · 입찰 · 예산 · 제외 검색어 조정 반영 유지 · 점검 3회/일"
+          "note": "쇼핑검색·파워링크 직접 운영 · 어제 더블 소재 입찰 하향·경쟁 브랜드 제외어 유지 · 어제 오후 구매 ROAS 200% 이상"
         },
         {
-          "time": "11:09",
-          "title": "오전 조정 적용",
-          "note": "더블 소재 입찰 하향 · 경쟁 브랜드 제외어 추가 완료 · CPC 내려옴 확인"
-        },
-        {
-          "time": "14:03",
-          "title": "오후 점검",
-          "note": "구매 2건 발생 · 구매 ROAS 200% 이상으로 양호 · 설정 변경 없음"
+          "title": "점검 일정",
+          "note": "10:30 · 14:00 · 20:40 하루 3회 · 입찰·예산·제외 검색어는 확인만 하고 임의 변경 없음"
         }
       ],
       "pending": [
         {
-          "time": "20:40",
-          "title": "저녁 마감 점검",
-          "note": "더블 소재 0전환 · 파워링크 저조 키워드 재확인 → 입찰·소재 판단"
+          "time": "14:00",
+          "title": "효율 점검 (오전 밀림 포함)",
+          "note": "오전 점검은 다른 인증 작업과 겹쳐 미실행 · 오늘 소진·구매 ROAS·비효율 키워드 확인"
         }
       ],
       "held": []
     }
   ]
+}
 };
 
 const $ = (id) => document.getElementById(id);
