@@ -280,7 +280,7 @@
     <img src="yohoho-desk.png" alt="따뜻한 서재 책상 앞에서 모니터를 보며 일하는 분홍색 ㅇ 캐릭터 요호호" width="1506" height="941">
     <div class="bubble">
       <div class="bubble-name"><i aria-hidden="true">ㅇ</i>요호호</div>
-      <p class="bubble-text" id="bubbleText">오늘 3건 발행 · 계정 보호와 검토로 잠시 멈췄어요 · 이모티콘 26장, 손그림 도안 10종 완성하고 단체톡도 열었어요!</p>
+      <p class="bubble-text" id="bubbleText">오늘 3건 발행 · 검토와 계정 보호로 채널은 잠시 쉬는 중 · 이모티콘 26장은 내일 등록, 손그림 도안 10종은 로그인만 남았어요!</p>
     </div>
   </section>
 
@@ -289,7 +289,7 @@
   <section class="grid" id="grid" aria-label="채널별 현황"></section>
 
   <footer class="foot">
-    <span id="updated">마지막 갱신 · 12.03 15:25</span>
+    <span id="updated">마지막 갱신 · 12.03 18:25</span>
     <button class="refresh" id="refreshBtn" type="button">새로고침</button>
   </footer>
 </main>
@@ -314,11 +314,11 @@ const FALLBACK_DATA =
     "owner": "대표님",
     "date": "2026-12-03",
     "dateLabel": "2026년 12월 3일 (목)",
-    "updatedAt": "2026-12-03 15:25"
+    "updatedAt": "2026-12-03 18:25"
   },
   "bubble": {
-    "template": "오늘 {published}건 발행 · 계정 보호와 검토로 잠시 멈췄어요 · 이모티콘 26장, 손그림 도안 10종 완성하고 단체톡도 열었어요!",
-    "templateDone": "오늘 {published}건 발행 · 계정 보호와 검토로 잠시 멈췄어요 · 이모티콘 26장, 손그림 도안 10종 완성하고 단체톡도 열었어요!"
+    "template": "오늘 {published}건 발행 · 검토와 계정 보호로 채널은 잠시 쉬는 중 · 이모티콘 26장은 내일 등록, 손그림 도안 10종은 로그인만 남았어요!",
+    "templateDone": "오늘 {published}건 발행 · 검토와 계정 보호로 채널은 잠시 쉬는 중 · 이모티콘 26장은 내일 등록, 손그림 도안 10종은 로그인만 남았어요!"
   },
   "channels": [
     {
@@ -329,7 +329,7 @@ const FALLBACK_DATA =
       "accent": "#D6408A",
       "tint": "#FDE9F2",
       "edge": "#F7D5E5",
-      "status": "오전 3건 게시 완료 · Meta 계정 검토 중이라 오후 회차 없이 정지",
+      "status": "오전 3건 게시 완료 · Meta 계정 검토 중이라 오후·저녁 회차 없이 정지",
       "published": [
         {
           "time": "09:00",
@@ -369,6 +369,11 @@ const FALLBACK_DATA =
           "time": "15:25",
           "title": "오후 상태",
           "note": "아직 검토 결과 없음 · 13:00 회차부터 모두 미발행 · 풀리면 1건씩 조심해서 재개"
+        },
+        {
+          "time": "18:25",
+          "title": "저녁 상태",
+          "note": "검토 결과 아직 없음 · 17:30 회차도 미발행 · 계정은 건드리지 않고 대기"
         }
       ],
       "pending": [],
@@ -387,7 +392,7 @@ const FALLBACK_DATA =
       "accent": "#DF6A3C",
       "tint": "#FDEEE4",
       "edge": "#F8DACB",
-      "status": "Meta 계정 검토 중 · 발행 일시정지 (16시·20시 회차 없음)",
+      "status": "Meta 계정 검토 중 · 발행 일시정지 (16시 회차도 없음 · 20시 보류)",
       "published": [],
       "extras": [
         {
@@ -398,6 +403,11 @@ const FALLBACK_DATA =
         {
           "title": "마지막 발행",
           "note": "12/2 20:00 피드 1건(실물 사진 3장) · 오늘은 발행 없음 · 16시 회차도 미발행"
+        },
+        {
+          "time": "18:25",
+          "title": "저녁 상태",
+          "note": "검토 결과 없음 · 20:00 회차는 보류 유지 · 풀리면 하루 1건 가볍게"
         }
       ],
       "pending": [
@@ -496,6 +506,11 @@ const FALLBACK_DATA =
           "time": "15:25",
           "title": "오늘 점검 중단",
           "note": "네이버 로그인이 사흘 새 세 번 막혀(영수증 확인·QR 환경 차단) 계정 잠금 예방 위해 12/4 오전까지 쉼"
+        },
+        {
+          "time": "18:25",
+          "title": "저녁 상태",
+          "note": "재개 전까지 로그인 시도 없음 · 20:00 점검도 쉼 · 12/4 오전에 풀고 10:30부터 확인"
         }
       ],
       "pending": [
@@ -571,6 +586,11 @@ const FALLBACK_DATA =
           "time": "14:10",
           "title": "로그인 차단",
           "note": "네이버가 원격 브라우저를 계정 보호 대상으로 판단 — 비밀번호·QR 두 경로 모두 차단 · 재시도 없이 중단, 오늘 수치는 미확인"
+        },
+        {
+          "time": "18:25",
+          "title": "저녁 상태",
+          "note": "재개 전까지 로그인 시도 없음 · 20:40 점검도 쉼 · 12/4 09:30 재개 뒤 10:30 점검"
         }
       ],
       "pending": [
